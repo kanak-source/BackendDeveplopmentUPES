@@ -85,16 +85,24 @@ V2 uses Django template inheritance to avoid repeating common HTML.
 
 `base.html` provides the common page structure, while individual pages extend it using:
 
+{% raw %}
+
 ```django
 {% extends 'todo/base.html' %}
 ```
 
+{% endraw %}
+
 Reusable components such as the header and footer are included using:
+
+{% raw %}
 
 ```django
 {% include 'todo/header.html' %}
 {% include 'todo/footer.html' %}
 ```
+
+{% endraw %}
 
 ## Static Files
 
@@ -186,8 +194,14 @@ Through Todo App V2, I learned how to:
 - Use Django template inheritance
 - Create reusable template components
 - Manage static CSS and JavaScript files
+
+{% raw %}
+
 - Use `{% load static %}`
 - Use `{% extends %}`, `{% block %}`, and `{% include %}`
+
+{% endraw %}
+
 - Configure Django `AppConfig`
 - Customize the Django Admin Panel
 - Use `get_object_or_404()`
@@ -198,3 +212,11 @@ Through Todo App V2, I learned how to:
 ## Conclusion
 
 Todo App V2 builds upon the basic Django Todo application by introducing a more structured and reusable project architecture. It demonstrates how Django templates, static files, admin customization, safer request handling, and application configuration can be combined to build a better organized web application.
+
+## Navigation
+
+[⬅️ Back to Experiment 15](../Readme.md)
+
+[🏠 Back to Lab Experiments](../../README.md)
+
+[🏠 Back to Main Repository](../../../README.md)

@@ -57,10 +57,34 @@ Practical implementation related to backend state management, including concepts
 
 Implementation of database connectivity and data handling using **MongoDB and Mongoose**.
 
-📁 [View Experiment 13A](./Experiment_13_A/README.md)
+📁 [View Experiment 13A](./Experiment_13_A/mongoose-demo/README.md)
 
 ---
+---
 
+## Experiment 15 — Django Todo Application & Custom Middleware
+
+Implementation of Django backend development using two Todo application versions along with custom request detection middleware.
+
+Topics include:
+
+- Django Models, Views and Templates
+- URL Routing
+- Django ORM
+- SQLite
+- CRUD Operations
+- Template Inheritance
+- Static Files
+- Django Admin
+- Custom Middleware
+- HTTP Request Detection
+- Request Processing Time
+
+📁 [View Experiment 15](./Experiment_15/Readme.md)
+
+📁 [View Todo App V1](./Experiment_15/Todo_app_1/README.md)
+
+📁 [View Todo App V2](./Experiment_15/Todo_app_2/README.md)
 # 🗂️ Lab Structure
 
 ```text
@@ -153,9 +177,11 @@ node server.js
 |---|---|---|
 | **Experiment 1** | HTML5 | [Open](./Experimenmt_1%20%28lab1-html5%29/README.md) |
 | **Experiment 5** | JavaScript | [Open](./Experiment_5/README.md) |
+| **Experiment 7 & 8** | ES6 To-Do Application | [Open](./Experiment_7%268/README.md) |
 | **Experiment 12** | Node.js & Express.js | [Open](./Experiment_12%20%28nodejs-express-lab%29/README.md) |
 | **Experiment 12B** | Sessions & Cookies | [Open](./Experiment_12_b/README.md) |
-| **Experiment 13A** | MongoDB & Mongoose | [Open](./Experiment_13_A/README.md) |
+| **Experiment 13A** | MongoDB & Mongoose | [Open](./Experiment_13_A/mongoose-demo/README.md) |
+| **Experiment 15** | Django Todo App & Custom Middleware | [Open](./Experiment_15/Readme.md) |
 
 ---
 

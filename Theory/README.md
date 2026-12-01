@@ -43,7 +43,50 @@ Unit 2 focuses on database interaction using ORM and API data validation.
 - Data Validation
 
 🔗 [View Unit 2 →](./unit%202/README.md)
+---
 
+## 📚 Unit 3 — Django Backend Development
+
+Unit 3 focuses on backend development using Django through a Student Management API and custom request logging middleware.
+
+### Topics Covered
+
+- Django Project & App Structure
+- URL Routing
+- Function-Based Views
+- HttpResponse & JsonResponse
+- Dynamic URL Parameters
+- JSON API Endpoints
+- Custom Django Middleware
+- Request & Response Logging
+- Request Processing Time
+
+🔗 [View Unit 3 →](./unit%203/README.md)
+
+---
+
+## 📚 Unit 4 — Docker, Containerization & CI/CD
+
+Unit 4 focuses on Docker containerization, Docker Compose, container management, and CI/CD using GitHub Actions and Docker Hub.
+
+### Topics Covered
+
+- Docker Images & Containers
+- Dockerfile
+- Docker Compose
+- Docker Networking
+- Docker Volumes & Bind Mounts
+- Port Mapping
+- Container Logs & Monitoring
+- FastAPI Containerization
+- Automated API Testing
+- GitHub Actions
+- Docker Hub
+- CI/CD Pipeline
+
+🔗 [View Unit 4 — Docker →](./unit%204/docker/Readme.md)
+
+🚀 [View PBL — FastAPI CI/CD →](./unit%204/docker/PBL_compose_demo/README.md)
 ---
 
 ## 💻 Technologies Used
@@ -92,6 +135,8 @@ Theory/
 |---|---|---|
 | **Unit 1** | Express, Flask, FastAPI, Sessions, SSR | [Open Unit 1](./Unit%201/README.md) |
 | **Unit 2** | SQLAlchemy ORM, SQLite, Pydantic Validation | [Open Unit 2](./unit%202/README.md) |
+| **Unit 3** | Django, JSON API, URL Routing, Middleware | [Open Unit 3](./unit%203/README.md) |
+| **Unit 4** | Docker, Compose, FastAPI, CI/CD | [Open Unit 4](./unit%204/docker/Readme.md) |
 
 ---
 

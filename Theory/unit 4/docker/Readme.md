@@ -740,6 +740,7 @@ After completing this unit, I gained practical understanding of:
 - [Dockerfile](./java-dockerfile/Dockerfile)
 - [Docker Compose Practical](./compose-demo/)
 - [Compose Configuration](./compose-demo/compose.yaml)
+- [PBL — FastAPI CI/CD with Docker](./PBL_compose_demo/README.md)
 
 ---
 
