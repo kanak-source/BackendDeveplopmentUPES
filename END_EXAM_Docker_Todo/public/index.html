@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Docker Todo App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Docker Todo App</h1>
+
+        <p class="subtitle">
+            Persistent Todo List using Node.js, Express and Docker
+        </p>
+
+        <div class="todo-form">
+            <input
+                id="todoInput"
+                type="text"
+                placeholder="Enter a new task"
+            >
+
+            <button id="addButton">
+                Add Task
+            </button>
+        </div>
+
+        <ul id="todoList"></ul>
+
+        <p id="emptyMessage">
+            No tasks yet. Add your first task.
+        </p>
+
+    </main>
+
+    <script>
+        const input = document.getElementById("todoInput");
+        const addButton = document.getElementById("addButton");
+        const todoList = document.getElementById("todoList");
+        const emptyMessage = document.getElementById("emptyMessage");
+
+        async function loadTodos() {
+            const response = await fetch("/api/todos");
+            const todos = await response.json();
+
+            todoList.innerHTML = "";
+
+            emptyMessage.style.display =
+                todos.length === 0 ? "block" : "none";
+
+            todos.forEach(todo => {
+                const li = document.createElement("li");
+
+                const title = document.createElement("span");
+                title.textContent = todo.title;
+
+                if (todo.completed) {
+                    title.classList.add("completed");
+                }
+
+                title.addEventListener("click", async () => {
+                    await fetch(`/api/todos/${todo.id}`, {
+                        method: "PUT"
+                    });
+
+                    loadTodos();
+                });
+
+                const deleteButton =
+                    document.createElement("button");
+
+                deleteButton.textContent = "Delete";
+                deleteButton.className = "delete";
+
+                deleteButton.addEventListener(
+                    "click",
+                    async () => {
+                        await fetch(`/api/todos/${todo.id}`, {
+                            method: "DELETE"
+                        });
+
+                        loadTodos();
+                    }
+                );
+
+                li.appendChild(title);
+                li.appendChild(deleteButton);
+
+                todoList.appendChild(li);
+            });
+        }
+
+        async function addTodo() {
+            const title = input.value.trim();
+
+            if (!title) {
+                return;
+            }
+
+            await fetch("/api/todos", {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    title: title
+                })
+            });
+
+            input.value = "";
+
+            loadTodos();
+        }
+
+        addButton.addEventListener("click", addTodo);
+
+        input.addEventListener("keydown", event => {
+            if (event.key === "Enter") {
+                addTodo();
+            }
+        });
+
+        loadTodos();
+    </script>
+
+</body>
+</html>
