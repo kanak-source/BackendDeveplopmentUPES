@@ -456,7 +456,7 @@ The repository documentation and supported static projects are available through
 | Theory Assignment 1 | LocalStorage Notes App | [Open](./Theory%20Assignment/Assignment_1/README.md) |
 | Theory Assignment 2 | PostgreSQL JSONB | [Open](./Theory%20Assignment/Assignment_2/README.md) |
 | Lab Test / Viva | Express + PostgreSQL Notes App | [Open](./Lab_Test%28Viva%29/my-notes/README.md) |
-
+| 🐳 **End Exam — Docker Todo** | [View End Exam](./END_EXAM_Docker_Todo/README.md) |
 ---
 
 # 🧭 Quick Navigation
@@ -470,7 +470,29 @@ The repository documentation and supported static projects are available through
 | 🎓 **Lab Test / Viva** | [View Lab Test](./Lab_Test%28Viva%29/my-notes/README.md) |
 | 🐳 **Docker Unit** | [View Docker](./Theory/unit%204/docker/Readme.md) |
 | 🚀 **PBL Project** | [View PBL](./Theory/unit%204/docker/PBL_compose_demo/README.md) |
+# 🐳 Backend Development End Exam — Dockerized Todo App
 
+A Node.js and Express Todo application containerized using Docker with persistent storage using a bind mount.
+
+### Concepts Demonstrated
+
+- Dockerfile
+- Docker Image & Container
+- `CMD`
+- `0.0.0.0` container networking
+- Port Mapping `8080:3000`
+- Bind Mounts
+- Persistent JSON Storage
+- `docker build`
+- `docker run`
+- `docker ps`
+- `docker logs`
+- `docker stop`
+- `docker rm`
+- `docker exec`
+- Container deletion and recreation with persistent data
+
+🔗 **[View End Exam Docker Todo Project →](./END_EXAM_Docker_Todo/README.md)**
 ---
 
 # 🎯 Repository Purpose
